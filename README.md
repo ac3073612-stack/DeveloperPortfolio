@@ -1,18 +1,30 @@
 # Developer Portfolio
 
-**Name:** Aditya  
-**Course:** B.Tech CSE AIML  
-**University:** K.R. Mangalam University
+Welcome to my Developer Portfolio. I am Aditya, a B.Tech CSE AIML student at K.R. Mangalam University. This repository contains my academic work, Linux practicals, automation scripts and API projects.
 
-## Question 1: Linux Commands & System Documentation
+## About Me
 
-This folder contains my system profile, binary conversions and command outputs.
+- Name: Aditya
+- Roll Number: 2601730238
+- Course: B.Tech CSE AIML
+- University: K.R. Mangalam University
 
-- [System Profile](Linux/system_profile.md)
-- [Command Outputs](Linux/commands_output.txt)
+## Portfolio Sections
 
-## Screenshots
+1. Linux – Linux commands and system documentation.
+2. ShellScripts – Shell scripting and automation.
+3. API – REST API interaction and JSON data.
+4. Portfolio – Personal projects and work.
 
-![System Profile](Screenshots/q1-system-profile.png)
+## Profiles
 
-![Command Outputs](Screenshots/q1-commands-output.png)
+- GitHub: https://github.com/ac3073612-stack
+- LinkedIn: Add your LinkedIn profile URL here.
+
+## Repository Structure
+
+- Linux/
+- ShellScripts/
+- API/
+- Portfolio/
+- Screenshots/
