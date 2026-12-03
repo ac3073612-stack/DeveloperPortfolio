@@ -19,7 +19,7 @@ Welcome to my Developer Portfolio. I am Aditya, a B.Tech CSE AIML student at K.R
 ## Profiles
 
 - GitHub: https://github.com/ac3073612-stack
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: www.linkedin.com/in/aditya-choudhary-99932b431
 
 ## Repository Structure
 
