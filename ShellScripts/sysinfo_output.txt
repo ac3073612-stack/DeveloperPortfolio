@@ -1,0 +1,17 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Aditya
+Roll Number: 2601730238
+Date: Thu, Dec  3, 2026  6:29:52 PM
+
+----- CPU INFORMATION -----
+model name	: AMD Ryzen 5 6600H with Radeon Graphics         
+CPU Cores: 12
+
+----- MEMORY INFORMATION -----
+
+----- TOP 3 PROCESSES BY CPU -----
+
+Report generated successfully.
+======================================
